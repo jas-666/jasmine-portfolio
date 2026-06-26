@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jasmine Akter | Portfolio</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navbar -->
+
+    <nav>
+        <div class="logo">Jasmine.dev</div>
+
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero -->
+
+    <section class="hero">
+
+        <div class="hero-text">
+
+            <h3>Hello, I'm</h3>
+
+            <h1>Jasmine Akter</h1>
+
+            <h2>
+                CSE Student |
+                Web Developer |
+                Aspiring App Developer
+            </h2>
+
+            <a href="#projects" class="btn">
+                View Projects
+            </a>
+
+        </div>
+
+        <div class="hero-image">
+
+            <img src="data:image/jpeg;base64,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" alt="Profile">
+
+        </div>
+
+    </section>
+
+    <!-- About -->
+
+    <section id="about">
+
+        <h2 class="section-title">About Me</h2>
+
+        <div class="card">
+
+            <p>
+                I am a Computer Science & Engineering student passionate
+                about building modern web applications and learning
+                new technologies.
+
+                I enjoy turning ideas into real-world projects through
+                creativity, problem-solving and continuous learning.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Skills -->
+
+    <section id="skills">
+
+        <h2 class="section-title">Skills</h2>
+
+        <div class="skills-container">
+
+            <div class="card">
+                <h3>Languages</h3>
+                <div class="tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                    <span>C++</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>Frontend</h3>
+                <div class="tags">
+                    <span>React.js</span>
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>Backend</h3>
+                <div class="tags">
+                    <span>Node.js</span>
+                    <span>Express.js</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>Database</h3>
+                <div class="tags">
+                    <span>MongoDB</span>
+                    <span>MySQL</span>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Projects -->
+
+    <section id="projects">
+
+        <h2 class="section-title">Projects</h2>
+
+        <div class="project-grid">
+
+            <div class="card">
+
+                <h3>🐾 Pet Adoption System</h3>
+
+                <p>
+                    A platform where users can browse,
+                    adopt and manage pet adoption requests.
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>🍔 Canteen Food Pre-Order</h3>
+
+                <p>
+                    Students can pre-order food online and
+                    avoid long waiting queues.
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>📚 Study Room Booking</h3>
+
+                <p>
+                    Students can book available study room
+                    seats and manage reservations.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Education -->
+
+    <section>
+
+        <h2 class="section-title">Education</h2>
+
+        <div class="card">
+
+            <h3>B.Sc. in Computer Science & Engineering</h3>
+
+            <p>Current Student</p>
+
+        </div>
+
+    </section>
+
+    <!-- Achievements -->
+
+    <section>
+
+        <h2 class="section-title">Achievements</h2>
+
+        <div class="card">
+
+            <ul>
+                <li>Hackathon Participant</li>
+                <li>Built Multiple Full Stack Projects</li>
+                <li>Learning MERN Stack Development</li>
+                <li>University Project Showcase</li>
+            </ul>
+
+        </div>
+
+    </section>
+
+    <!-- Career Goal -->
+
+    <section>
+
+        <h2 class="section-title">Career Goal</h2>
+
+        <div class="card">
+
+            <p>
+                My goal is to become a skilled Full Stack
+                Developer and Mobile App Developer.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Contact -->
+
+    <section id="contact">
+
+        <h2 class="section-title">Contact</h2>
+
+        <div class="card">
+
+            <p>Email: jes.juii.004@gmail.com</p>
+
+            <p>GitHub: <a href="https://github.com/jas-666" target="_blank">github.com/jas-666</a></p>
+
+             <p>LinkedIn: <a href="https://www.linkedin.com/in/jasmine-akter-4a3b52387" target="_blank">linkedin.com/in/jasmine-akter</a></p>
+
+        </div>
+
+    </section>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
